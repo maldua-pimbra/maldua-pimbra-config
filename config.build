@@ -10,5 +10,12 @@
 %GIT_OVERRIDES          = zm-web-client.remote=maldua-pimbra
 %GIT_OVERRIDES          = zm-web-client.tag=10.1.21.p1-maldua
 
+## zm-nginx-conf
+### Disable http2 to mitigate NGINX2Root partially.
+### - Mitigates CVE-2026-123007.
+### - Mitigates CVE-2026-123633.
+%GIT_OVERRIDES          = zm-nginx-conf.remote=maldua-pimbra
+%GIT_OVERRIDES          = zm-nginx-conf.tag=10.1.21.p1-maldua
+
 # Pimbra patches - END
 
